@@ -60,6 +60,7 @@
     - [4.3.3 查询构造器](guide/backend/advanced/query.md)
     - [4.3.4 消息推送](guide/backend/advanced/push.md)
     - [4.3.5 内容审核](guide/backend/advanced/review.md)
+    - [4.3.6 消息模板对接（无需二开 core）](guide/backend/advanced/message-template.md)
   - [4.4 MCP 工具](guide/backend/mcp/index.md)
     - [4.4.1 配置说明](guide/backend/mcp/configuration.md)
     - [4.4.2 编辑器接入](guide/backend/mcp/ide.md)
@@ -100,6 +101,7 @@
 
 - [9. 更新日志](guide/changelog/index.md)
 
+  - [v5.1.6](guide/changelog/v5.1.6.md)
   - [v5.1.5](guide/changelog/v5.1.5.md)
   - [v5.1.4](guide/changelog/v5.1.4.md)
   - [v5.1](guide/changelog/v5.1.md)

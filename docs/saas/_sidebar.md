@@ -98,12 +98,13 @@
     - [4.3.4 消息推送](guide/backend/advanced/push.md)
     - [4.3.5 内容审核](guide/backend/advanced/review.md)
     - [4.3.6 命令行](guide/backend/advanced/command.md)
-    - [4.3.7 MCP 工具](guide/backend/advanced/mcp/index.md)
-      - [配置说明](guide/backend/advanced/mcp/configuration.md)
-      - [编辑器接入](guide/backend/advanced/mcp/ide.md)
-      - [自定义工具](guide/backend/advanced/mcp/custom-tools.md)
-      - [生产环境](guide/backend/advanced/mcp/production.md)
-      - [常见问题](guide/backend/advanced/mcp/faq.md)
+    - [4.3.7 消息模板对接（无需二开 core）](guide/backend/advanced/message-template.md)
+  - [4.4 MCP 工具](guide/backend/advanced/mcp/index.md)
+    - [4.4.1 配置说明](guide/backend/advanced/mcp/configuration.md)
+    - [4.4.2 编辑器接入](guide/backend/advanced/mcp/ide.md)
+    - [4.4.3 自定义工具](guide/backend/advanced/mcp/custom-tools.md)
+    - [4.4.4 生产环境](guide/backend/advanced/mcp/production.md)
+    - [4.4.5 常见问题](guide/backend/advanced/mcp/faq.md)
 
 - [5. 二开指南](guide/dev-guide/index.md)
 
@@ -137,6 +138,8 @@
   - [8.4 部署问题](guide/faq/deploy.md)
 
 - [9. 更新日志](guide/changelog/index.md)
+  - [v5.2.1](guide/changelog/v5.2.1.md)
+  - [v5.2.0](guide/changelog/v5.2.0.md)
   - [v5.1.5](guide/changelog/v5.1.5.md)
   - [v5.1.4](guide/changelog/v5.1.4.md)
   - [v5.1.3](guide/changelog/v5.1.3.md)

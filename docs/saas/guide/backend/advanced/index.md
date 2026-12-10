@@ -6,6 +6,6 @@
 - [应用插件](plugin.md)
 - [查询构造器](query.md)
 - [消息推送](push.md)
+- [消息模板对接（无需二开 core）](message-template.md)
 - [内容审核](review.md)
 - [命令行](command.md)
-- [MCP 工具](mcp/index.md)

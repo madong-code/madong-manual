@@ -6,6 +6,8 @@
 
 > 每个版本一个独立文件，命名规律 `v<major>.<minor>.<patch>.md`；`v5.0.md` 额外保留初始版本总览。
 
+- [v5.2.1](./v5.2.1.md) — 2026-12-09：统一消息模板内核、第三方登录配置与授权绑定、回收站批量恢复与选择器、租户超管跨租户切换修复（#5）
+- [v5.2.0](./v5.2.0.md) — 2026-09-29：MCP 端点接入、菜单徽标推送、租户编码登录、上传空间隔离、Swow 协程支持
 - [v5.1.5](./v5.1.5.md) — 2026-11-05：平台端鉴权与 JWT 密钥安全加固、导出路径遍历修复、多租户消息数据与插件安装链路修复、安装向导与回归测试完善
 - [v5.1.4](./v5.1.4.md) — 2026-10-30：菜单应用下拉分模式取数与端别参数、CRUD 刷新携带搜索条件、站点配置与门户友链、字典分组枚举、demo 插件示例资源同步
 - [v5.1.3](./v5.1.3.md) — 2026-09-02：租户插件体系重构（授权与安装态拆分、生命周期编排、平台分发中心）
@@ -32,7 +34,7 @@
 - OpenAPI 注解路由（`#[OA\...]`），自动生成 `/adminapi/openapi` 文档。
 - JWT 鉴权 + `#[Permission(code)]` 注解 + Casbin RBAC 权限体系。
 - 通用 `Crud` 控制器（列表/增删改/回收站/导入导出）。
-- 内置高级能力：Web 终端（phpseclib + SSE）、应用插件（运行时 `backend/plugin/`）、查询构造器（`madong/query` 的前缀过滤）、消息推送（`MessagePusher` + webman/push WebSocket）、内容审核（可插件扩展类型）。
+- 内置高级能力：Web 终端（phpseclib + SSE）、应用插件（运行时 `backend/plugin/`）、查询构造器（`madong/query` 的前缀过滤）、消息推送（`MessagePusher` + webman/push WebSocket）、统一消息模板（`MessageTemplateFacade`，支持邮件/短信/站内信/Webhook，无需二开 `core/*` 即可对接）、内容审核（可插件扩展类型）。对接方式见[消息模板对接](../backend/advanced/message-template.md)。
 - Phinx 迁移、Redis 3 连接组、MySQL 表前缀 `md_`。
 
 ### 前端能力
